@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Blog</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        /* Header */
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #555;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* (Hover removed) */
+
+        /* Layout */
+        .container {
+            display: flex;
+            margin: 20px;
+        }
+
+        /* Blog posts */
+        .content {
+            flex: 70%;
+            background: white;
+            padding: 20px;
+            margin-right: 10px;
+        }
+
+        .post {
+            margin-bottom: 20px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            flex: 30%;
+            background: #ddd;
+            padding: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Blog</h1>
+        <p>Welcome to my personal blog</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Posts</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Main Layout -->
+    <div class="container">
+
+        <!-- Blog Content -->
+        <div class="content">
+            
+            <div class="post">
+                <h2>First Blog Post</h2>
+                <p>This is a simple blog layout using HTML and CSS.</p>
+            </div>
+
+            <div class="post">
+                <h2>Second Blog Post</h2>
+                <p>Learning web development is fun and useful.</p>
+            </div>
+
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>About Me</h3>
+            <p>I am a student learning web development.</p>
+
+            <h3>Categories</h3>
+            <ul>
+                <li>Technology</li>
+                <li>Education</li>
+                <li>Life</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Blog</p>
+    </footer>
+
+</body>
+</html>
